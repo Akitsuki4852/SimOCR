@@ -33,7 +33,7 @@ jobs:
       # 顺序不能变：init → build → analyze。CodeQL 的 C# 提取器要求"编译发生在 init 之后"，
       # 否则它抓不到生成的代码与 WPF 的 XAML 编译产物。
       - name: Initialize CodeQL
-        uses: github/codeql-action/init@9b3254085494b55a0f7c4c2b3d2d52cc712ce370 # v4
+        uses: github/codeql-action/init@915412ff23e8b7659517e607487dbeae018f2934 # v4
         with:
           languages: csharp
           build-mode: manual
