@@ -29,7 +29,7 @@
       结论写在 RecognitionService / AppSettings 的注释里。
     -->
     <PackageReference Include="RapidOcrNet" Version="4.2.0" />
-    <PackageReference Include="YamlDotNet" Version="18.1.0" />
+    <PackageReference Include="YamlDotNet" Version="18.1.1" />
   </ItemGroup>
 
   <ItemGroup>
